@@ -3,9 +3,8 @@
 <suite name="All Test Suite">
     <test verbose="2" preserve-order="true" name="C:/Users/soumy/IdeaProjects/ATB12xSeleniumAdvanceFramework">
         <classes>
-            <class name="com.thetestingacademy.tests.sample.TestCaseBoilerPlate">
-                <methods><include name="test"/>
-                </methods>
+            <class
+                    name="com.thetestingacademy.tests.sample.TestCaseBoilerPlate">
             </class>
         </classes>
     </test>
